@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>作ったアプリ一覧</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      background: #f5f7fb;
+      color: #222;
+    }
+
+    header {
+      padding: 48px 24px;
+      text-align: center;
+      background: white;
+    }
+
+    header h1 {
+      margin: 0 0 12px;
+      font-size: 32px;
+    }
+
+    header p {
+      margin: 0;
+      color: #666;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 22px;
+    }
+
+    .card p {
+      color: #666;
+      line-height: 1.7;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #eef2ff;
+      color: #4f46e5;
+      font-size: 13px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: #111827;
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>いちらんかりん作成アプリ</h1>
+  <p>これまで制作したアプリをまとめています。</p>
+</header>
+
+<main class="container">
+  <section class="card">
+    <span class="tag">SDVX</span>
+    <h2>EG to Nabla</h2>
+    <p>SDVXコナステ版のスコアを登録することで、AC版VFを計算できます。</p>
+    <a href="https://1r4n-karin.github.io/SDVX-EG-to-Nabla/" class="button">詳しく見る</a>
+  </section>
+
+  <section class="card">
+    <span class="tag">SDVX</span>
+    <h2>Lv18チェックツール</h2>
+    <p>SDVXコナステ版のLv18のチェックツールです</p>
+    <a href="https://1r4n-karin.github.io/SDVX-Lv18-PUC/" class="button">詳しく見る</a>
+  </section>
+
+</main>
+
+</body>
+</html>
